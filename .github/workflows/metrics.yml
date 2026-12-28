@@ -1,0 +1,34 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # Her 12 saatte bir otomatik günceller
+  workflow_dispatch:       # Actions sekmesinden manuel çalıştırma butonu
+  push:
+    branches: ["main"]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: emirhanuzgun
+          template: terminal
+          base: header, activity, community, repositories
+          config_timezone: Europe/Istanbul
+          config_display: regular
+          config_twemoji: yes
+          # Kullanılan Diller Eklentisi
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          # Kodlama Alışkanlıkları (İsteğe bağlı, sade tutmak için kapatılabilir)
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: no
