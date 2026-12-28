@@ -24,34 +24,50 @@
 
 <h2 align="center">🛠️ Languages & Tools</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,vscode,figma,autocad&theme=dark" alt="Languages and Tools" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,vscode,figma,autocad&theme=dark" alt="Languages and Tools" />
 </p>
 
 <h2 align="center">🚀 Featured Projects</h2>
-<p align="center">
-  <a href="https://github.com/emirhanuzgun/danteclient-web">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=emirhanuzgun&repo=danteclient-web&theme=nightowl&hide_border=true&border_radius=10" alt="DanteClient Web" />
-  </a>
-  <a href="https://github.com/emirhanuzgun/randevip">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=emirhanuzgun&repo=randevip&theme=nightowl&hide_border=true&border_radius=10" alt="Randevip" />
-  </a>
-</p>
+<div align="center">
 
-<h2 align="center">📊 GitHub Stats</h2>
+| Proje | Açıklama | Teknolojiler | Durum |
+| :--- | :--- | :--- | :---: |
+| **[DanteClient](https://github.com/emirhanuzgun/danteclient-web)** | Özel Minecraft Fabric launcher ve web arayüzü | `JS` `Supabase` `HTML/CSS` | ![Live](https://img.shields.io/badge/Live-a371f7?style=flat-square) |
+| **COSMO Eyes** | ESP32-C3 & OLED ekranlı taşınabilir donanım ve 3D kasa | `C++` `ESP32` `Fusion 360` | ![Private](https://img.shields.io/badge/Private-011627?style=flat-square) |
+| **debugwdante** | Otomatik web QA ve hata tarama CLI aracı | `Node.js` `Playwright` | ![Private](https://img.shields.io/badge/Private-011627?style=flat-square) |
+| **[emirhanuzgun.dev](https://emirhanuzgun.dev/)** | Kişisel portföy ve dijital tasarım vitrini | `HTML` `CSS` `JS` | ![Live](https://img.shields.io/badge/Live-a371f7?style=flat-square) |
+
+</div>
+
+<h2 align="center">📊 GitHub & Coding Stats</h2>
 <p align="center">
   <a href="https://github.com/emirhanuzgun">
-    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=emirhanuzgun&cache_seconds=7200&theme=nightowl&hide_border=true&border_radius=10" alt="emirhanuzgun's GitHub Stats" />
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=emirhanuzgun&cache_seconds=7200&theme=nightowl&hide_border=true&border_radius=10" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/emirhanuzgun">
     <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=emirhanuzgun&langs_count=8&layout=compact&theme=nightowl&hide_border=true&border_radius=10" alt="Top Languages" />
   </a>
 </p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/wakatime?username=40f88b97-21bd-4473-978e-74b2b38f2063&theme=nightowl&hide_border=true&border_radius=10&layout=compact" alt="WakaTime Stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=emirhanuzgun&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
+</p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=emirhanuzgun&theme=nightowl&hide_border=true&cache_seconds=86400" alt="emirhanuzgun's GitHub Streak" width="55%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emirhanuzgun&bg_color=011627&color=a371f7&line=a371f7&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </p>
+
 
 <h2 align="center">🎧 Currently Listening</h2>
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=BURAYA_SPOTIFY_UID_GELECEK&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=a371f7&bar_color_cover=false" alt="Spotify Now Playing" />
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=3pqudmwom4z8jrparvu6s773a&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3pqudmwom4z8jrparvu6s773a&cover_image=true&theme=novatorem&show_offline=false&background_color=011627&interchange=false&profanity=false&hide_remaster=false&bar_color=a371f7&bar_color_cover=false" alt="spotify-github-profile" />
+  </a>
+</p>
+
+
+<br/>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </p>
